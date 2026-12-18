@@ -2,6 +2,10 @@
 
 갤럭시 탭에서 Ubuntu를 열고 코드를 편집·빌드할 수 있는 Android 터미널과 Ubuntu 개발 도구입니다.
 
+## 기기에 맞는 프로그램 선택
+
+갤럭시 탭에 처음 설치할 때는 [Galaxy Terminal](#galaxy-terminal-설치)부터 시작하세요. IDE와 파일 관리자, 서버 관리자는 Ubuntu 안에서 실행합니다.
+
 | 프로그램 | 공식 다운로드 | 소스와 사용법 | 버전별 기록 |
 | --- | --- | --- | --- |
 | Galaxy Terminal (Android) | [0.5.0 APK](https://github.com/qqqqdh/Galaxy/releases/tag/terminal-v0.5.0) | [터미널 사용법과 빌드](terminal/) | [터미널 배포 기록](versions/terminal/) |
@@ -9,7 +13,7 @@
 | Galaxy 파일 관리자 (Ubuntu) | [0.1.2 실행 파일](https://github.com/qqqqdh/Galaxy/releases/tag/file-manager-v0.1.2) | [파일 관리자](file-manager/) | [파일 관리자 버전 기록](versions/file-manager/) |
 | Galaxy 서버 실행 관리자 (Ubuntu) | [0.1.1 실행 파일](https://github.com/qqqqdh/Galaxy/releases/tag/server-manager-v0.1.1) | [서버 실행 관리자](server-manager/) | [서버 실행 관리자 버전 기록](versions/server-manager/) |
 
-## 최신 릴리스 변경 사항
+## 터미널과 개발 도구의 주요 변경 사항
 
 - Galaxy Terminal은 Ubuntu 셸 탭, 내장 브라우저의 페이지 상태 유지와 가로 분할 화면을 지원합니다. Ubuntu에 `galaxy-open`, `galaxy-share`, `galaxy-doctor`가 포함됩니다.
 - Galaxy Terminal 0.5.0은 백그라운드 셸의 화면 갱신을 쉬게 하고 탭 전환과 트랙패드 스크롤 반응을 개선합니다. Galaxy IDE 0.2.1은 셸 출력 해석과 편집기 화면 갱신을 분리합니다.
